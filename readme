@@ -1,0 +1,103 @@
+# FinTech Savings Account Dormancy and Customer Churn Prediction
+
+## Project Overview
+This project uses Machine Learning to predict whether a FinTech savings account customer is likely to churn within the next 90 days.
+
+The goal is to identify customers at risk of leaving and help businesses develop targeted customer-retention strategies.
+
+## Dataset
+- 100,000 customer records
+- 17 original features
+- Target variable: `churn_90d`
+- 1 = Customer churned
+- 0 = Customer did not churn
+
+*Note: Dataset files are excluded from this public repository.*
+
+## Technologies Used
+- Python
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Scikit-learn
+- PostgreSQL
+- SQLAlchemy
+- Streamlit
+- Joblib
+
+## Project Workflow
+
+1. Data Cleaning and Preprocessing
+2. Exploratory Data Analysis (EDA)
+3. Feature Engineering
+4. Machine Learning Model Training
+5. Model Evaluation and Threshold Optimization
+6. Customer Churn Risk Prediction
+7. Business Insights and Recommendations
+8. PostgreSQL Database Integration
+9. Streamlit Dashboard Development
+
+## Machine Learning Models
+- Logistic Regression
+- Random Forest Classifier
+- Extra Trees Classifier
+
+Logistic Regression was selected for the final prediction model.
+
+## Final Model Performance
+
+| Metric | Test Result |
+|---|---:|
+| Accuracy | 89.23% |
+| Precision | 17.92% |
+| Recall | 32.20% |
+| F1-score | 23.02% |
+| ROC-AUC | 73.43% |
+| PR-AUC | 17.68% |
+
+Selected classification threshold: 0.70.
+
+## Business Insights
+The analysis identified several patterns associated with customer churn:
+- Customers with more failed payments showed higher churn rates.
+- Customers with more support tickets showed higher churn rates.
+- Customers with shorter account tenure showed higher churn rates.
+- Customers with longer login inactivity showed higher churn rates.
+- Customers using auto-save had a lower observed churn rate.
+
+These are observed associations, not proof of causation.
+
+## Streamlit Dashboard
+The dashboard provides:
+- Customer overview metrics
+- Customer churn distribution
+- Individual customer churn prediction
+- Churn probability
+- Low, Medium and High risk classification
+
+## Project Files
+- `app.py` – Streamlit dashboard
+- `eda.py` – Exploratory Data Analysis
+- `clean_data.py` – Data cleaning
+- `feature_engineering.py` – Feature engineering
+- `model_training.py` – Model training and evaluation
+- `risk_prediction.py` – Customer risk prediction
+- `business_insights.py` – Business analysis
+- `load_to_postgress.py` – PostgreSQL data loading
+- `fintech_churn_model.pkl` – Trained model
+- `requirements.txt` – Python dependencies
+
+## How to Run
+
+1. Clone or download this repository.
+2. Install the required dependencies:
+
+   `pip install -r requirements.txt`
+
+3. Place the required dataset files in the `dataset` folder.
+4. Configure your PostgreSQL database.
+5. Run the Streamlit dashboard:
+
+   `streamlit run app.py`
+
+## Conclusion
+This project demonstrates how Machine Learning can support customer churn prediction and help FinTech businesses identify customers who may need retention support.
